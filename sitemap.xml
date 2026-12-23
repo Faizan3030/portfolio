@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
 <loc>https://faizan3030.github.io/portfolio/</loc>
+<image:image>
+<image:loc>https://faizan3030.github.io/portfolio/images/portrait.webp</image:loc>
+</image:image>
 </url>
 <url>
 <loc>https://faizan3030.github.io/portfolio/work/</loc>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/</loc>
 </url>
 <url>
 <loc>https://faizan3030.github.io/portfolio/services/</loc>
@@ -16,15 +22,143 @@
 <loc>https://faizan3030.github.io/portfolio/archive/</loc>
 </url>
 <url>
-<loc>https://faizan3030.github.io/portfolio/about/</loc>
-</url>
-<url>
 <loc>https://faizan3030.github.io/portfolio/contact/</loc>
 </url>
 <url>
+<loc>https://faizan3030.github.io/portfolio/about/</loc>
+<image:image>
+<image:loc>https://faizan3030.github.io/portfolio/images/portrait.webp</image:loc>
+</image:image>
+</url>
+<url>
 <loc>https://faizan3030.github.io/portfolio/work/krazy-solutions/</loc>
+<image:image>
+<image:loc>https://faizan3030.github.io/portfolio/images/projects/krazy-solutions/home.webp</image:loc>
+</image:image>
+<image:image>
+<image:loc>https://faizan3030.github.io/portfolio/images/projects/krazy-solutions/services.webp</image:loc>
+</image:image>
+<image:image>
+<image:loc>https://faizan3030.github.io/portfolio/images/projects/krazy-solutions/service-page.webp</image:loc>
+</image:image>
 </url>
 <url>
 <loc>https://faizan3030.github.io/portfolio/work/digital-atelier/</loc>
+<image:image>
+<image:loc>https://faizan3030.github.io/portfolio/images/projects/digital-atelier/home.webp</image:loc>
+</image:image>
+<image:image>
+<image:loc>https://faizan3030.github.io/portfolio/images/projects/digital-atelier/developer.webp</image:loc>
+</image:image>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/website-development/</loc>
+<video:video>
+<video:title>Website development: AI concept film</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/website-development.jpg</video:thumbnail_loc>
+<video:description>A lamp shop's site takes too long to open, so the customer leaves. A concept film made with AI by Faizan Ahmad Sohail.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/website-development.mp4</video:content_loc>
+<video:duration>23</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/e-commerce/</loc>
+<video:video>
+<video:title>E-commerce development: AI concept film</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/e-commerce.jpg</video:thumbnail_loc>
+<video:description>The bakery is closed. The online shop isn't. A concept film made with AI by Faizan Ahmad Sohail.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/e-commerce.mp4</video:content_loc>
+<video:duration>27</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/ai-agents/</loc>
+<video:video>
+<video:title>AI agents and automation: AI concept film</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/ai-agents.jpg</video:thumbnail_loc>
+<video:description>The best message of the year arrives at three in the morning. Nobody is awake to answer it. A concept film made with AI by Faizan Ahmad Sohail.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/ai-agents.mp4</video:content_loc>
+<video:duration>24</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/business-systems/</loc>
+<video:video>
+<video:title>Business systems: AI concept film</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/business-systems.jpg</video:thumbnail_loc>
+<video:description>Twenty-seven spreadsheets, twenty-seven answers, one confused meeting. A concept film made with AI by Faizan Ahmad Sohail.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/business-systems.mp4</video:content_loc>
+<video:duration>24</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/creative-direction/</loc>
+<video:video>
+<video:title>Creative direction: AI concept film</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/creative-direction.jpg</video:thumbnail_loc>
+<video:description>A dull tea advert gets an otter, an ocean and a second chance. A concept film made with AI by Faizan Ahmad Sohail.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/creative-direction.mp4</video:content_loc>
+<video:duration>21</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/room-nine-1/</loc>
+<video:video>
+<video:title>Room Nine, episode 1: AI animated short</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/room-nine-1.jpg</video:thumbnail_loc>
+<video:description>At her father's funeral, a stranger is wearing the ring Nora's mother was buried with. She hands Nora a hotel key and tells her to come alone.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/room-nine-1.mp4</video:content_loc>
+<video:duration>35</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/wrong-groom-1/</loc>
+<video:video>
+<video:title>The Wrong Groom, episode 1: AI animated short</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/wrong-groom-1.jpg</video:thumbnail_loc>
+<video:description>The veil comes up and it isn't the man she was supposed to marry. He has a good reason. An animated short made with AI by Faizan Ahmad Sohail.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/wrong-groom-1.mp4</video:content_loc>
+<video:duration>22</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/new-driver-2/</loc>
+<video:video>
+<video:title>The New Driver, episode 2: AI animated short</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/new-driver-2.jpg</video:thumbnail_loc>
+<video:description>First day driving the family to the office. The scenic route goes backwards, through a swimming pool, and picks up a goat.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/new-driver-2.mp4</video:content_loc>
+<video:duration>17</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/butter-chicken-1/</loc>
+<video:video>
+<video:title>Butter Chicken Wars, episode 1: AI animated short</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/butter-chicken-1.jpg</video:thumbnail_loc>
+<video:description>New neighbours bring a pot of Delhi butter chicken to a Lahori family. The whole building ends up at war over it.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/butter-chicken-1.mp4</video:content_loc>
+<video:duration>21</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://faizan3030.github.io/portfolio/video/butter-chicken-7/</loc>
+<video:video>
+<video:title>Butter Chicken Wars, episode 7: AI animated short</video:title>
+<video:thumbnail_loc>https://faizan3030.github.io/portfolio/og/butter-chicken-7.jpg</video:thumbnail_loc>
+<video:description>A chef from Paris asks for very little spice. The two aunties finally agree on something. An animated short made with AI by Faizan Ahmad Sohail.</video:description>
+<video:content_loc>https://faizan3030.github.io/portfolio/videos/butter-chicken-7.mp4</video:content_loc>
+<video:duration>21</video:duration>
+<video:publication_date>2026-12-23T21:00:00+05:00</video:publication_date>
+</video:video>
 </url>
 </urlset>
