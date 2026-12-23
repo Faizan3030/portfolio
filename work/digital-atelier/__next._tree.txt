@@ -1,4 +1,4 @@
-:HL["/portfolio/_next/static/chunks/0-6x6whlb2ly7.css","style"]
+:HL["/portfolio/_next/static/chunks/0bancl-9_pmt1.css","style"]
 :HL["/portfolio/_next/static/media/archivo-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/_next/static/media/gloock-s.p.1x04plwujse_i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/_next/static/media/martian_mono.p.3t1ax4g-8tve9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"digital-atelier","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":131168,"c":"$Q2"}]]
-0:{"b":"GkvbViCZWyREhG0rPdrsP","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"mfY24p9toL-Q09TiCPdFZ","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
